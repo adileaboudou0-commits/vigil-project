@@ -2,7 +2,7 @@
 from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel, Field
 
-from . import engine
+import engine
 
 app = FastAPI(title="Vigil API", version="0.1.0", docs_url="/docs")
 
